@@ -63,6 +63,7 @@
   .photos.sport{grid-template-columns:1fr 1.98fr}
   .casestudy{margin-top:24px}
   .photos.trio{grid-template-columns:repeat(3,1fr);margin-top:22px}
+  .photos.duo{grid-template-columns:1fr 1fr}
   .photos.single{grid-template-columns:1fr}
   .photos.pair{grid-template-columns:1.88fr 1.97fr}
   .photos.hope{grid-template-columns:1.82fr 1.45fr 1.78fr}
@@ -80,7 +81,7 @@
     body{font-size:17px} .wrap{padding:0 22px}
     nav ul{display:none}
     .hero{padding:48px 0} .hero .wrap{grid-template-columns:1fr;gap:32px} .hero img{max-width:420px}
-    .grid2,.split,.photos.stf,.photos.sport,.photos.hope,.photos.pair,.photos.trio{grid-template-columns:1fr}
+    .grid2,.split,.photos.stf,.photos.sport,.photos.hope,.photos.pair,.photos.trio,.photos.duo{grid-template-columns:1fr}
     .stats{grid-template-columns:1fr} .bar{grid-template-columns:120px 1fr 40px}
     .photos.stf figure:not(:last-child),.photos.sport figure:first-child,.photos.sport figure:nth-child(3){max-width:420px} section{padding:52px 0} .card{padding:24px}
   }
@@ -358,6 +359,15 @@
     <figure><img src="images/hope-class.jpg" alt="Students in a classroom in Bhuj raising their thumbs on a video call" loading="lazy" width="993" height="546"><figcaption>The class in Bhuj, thumbs up.</figcaption></figure>
     <figure><img src="images/hope-teaching.jpg" alt="Devang teaching over video call" loading="lazy" width="790" height="544"><figcaption>Teaching from my end of the call.</figcaption></figure>
     <figure><img src="images/hope-slide.jpg" alt="Presentation slide asking: who is smarter, you or AI?" loading="lazy" width="1332" height="750"><figcaption>One of the questions we discussed.</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="cloak"><div class="wrap">
+  <h2>Invisibility Cloak</h2>
+  <p class="lead">A small computer vision experiment in Python with OpenCV: the program finds the blue of my physics book in each frame and fills that area with the background, so the book vanishes.</p>
+  <div class="photos duo">
+    <figure><video src="videos/cloak-before.mp4" poster="images/cloak-before-poster.jpg" controls playsinline preload="none" width="1620" height="1080" aria-label="Original video of Devang holding a physics book"></video><figcaption>Before: holding the book.</figcaption></figure>
+    <figure><video src="videos/cloak-after.mp4" poster="images/cloak-after-poster.jpg" controls playsinline preload="none" width="1620" height="1080" aria-label="Processed video where the book has vanished"></video><figcaption>After: the book is gone.</figcaption></figure>
   </div>
 </div></section>
 
