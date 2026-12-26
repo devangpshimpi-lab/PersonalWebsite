@@ -61,6 +61,8 @@
   .photos{display:grid;gap:22px;margin-top:34px;align-items:start}
   .photos.stf{grid-template-columns:3fr 3fr 5.33fr}
   .photos.sport{grid-template-columns:1fr 1.98fr}
+  .photos.single{grid-template-columns:1fr}
+  .photos.pair{grid-template-columns:1.56fr 1.09fr}
   .photos.hope{grid-template-columns:1.82fr 1.45fr 1.78fr}
   figure img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#efece4;display:block}
   figure video{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#000;display:block}
@@ -76,7 +78,7 @@
     body{font-size:17px} .wrap{padding:0 22px}
     nav ul{display:none}
     .hero{padding:48px 0} .hero .wrap{grid-template-columns:1fr;gap:32px} .hero img{max-width:420px}
-    .grid2,.split,.photos.stf,.photos.sport,.photos.hope{grid-template-columns:1fr}
+    .grid2,.split,.photos.stf,.photos.sport,.photos.hope,.photos.pair{grid-template-columns:1fr}
     .stats{grid-template-columns:1fr} .bar{grid-template-columns:120px 1fr 40px}
     .photos.stf figure:not(:last-child),.photos.sport figure:first-child,.photos.sport figure:nth-child(3){max-width:420px} section{padding:52px 0} .card{padding:24px}
   }
@@ -328,8 +330,17 @@
 </div></section>
 
 <section id="hope"><div class="wrap">
-  <h2>Teaching with Hope Foundation, Bhuj</h2>
-  <p class="lead">I taught an online session on AI to students from underserved backgrounds, joining them over video with Hope Foundation in Bhuj.</p>
+  <h2>Teaching Over Video</h2>
+  <p class="lead">I have taught online sessions on AI to students from underserved backgrounds through Kurniv Foundation and Hope Foundation, Bhuj.</p>
+  <h3>Kurniv Foundation</h3>
+  <div class="photos single">
+    <figure><img src="images/kurniv-class.jpg" alt="Grid of participants on a video call, many giving a thumbs up" loading="lazy" width="1764" height="595"><figcaption>The class on our call.</figcaption></figure>
+  </div>
+  <div class="photos pair">
+    <figure><img src="images/kurniv-ml.jpg" alt="Presentation slide explaining machine learning" loading="lazy" width="1492" height="956"><figcaption>Explaining machine learning.</figcaption></figure>
+    <figure><img src="images/kurniv-conclusion.jpg" alt="Presentation slide summarising what the class learned about AI" loading="lazy" width="952" height="872"><figcaption>Wrapping up: what we learned.</figcaption></figure>
+  </div>
+  <h3 style="margin-top:44px">Hope Foundation, Bhuj</h3>
   <div class="photos hope">
     <figure><img src="images/hope-class.jpg" alt="Students in a classroom in Bhuj raising their thumbs on a video call" loading="lazy" width="993" height="546"><figcaption>The class in Bhuj, thumbs up.</figcaption></figure>
     <figure><img src="images/hope-teaching.jpg" alt="Devang teaching over video call" loading="lazy" width="790" height="544"><figcaption>Teaching from my end of the call.</figcaption></figure>
