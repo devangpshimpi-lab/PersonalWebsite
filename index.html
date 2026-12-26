@@ -61,6 +61,8 @@
   .photos{display:grid;gap:22px;margin-top:34px;align-items:start}
   .photos.stf{grid-template-columns:3fr 3fr 5.33fr}
   .photos.sport{grid-template-columns:1fr 1.98fr}
+  .casestudy{margin-top:24px}
+  .photos.trio{grid-template-columns:repeat(3,1fr);margin-top:22px}
   .photos.single{grid-template-columns:1fr}
   .photos.pair{grid-template-columns:1.88fr 1.97fr}
   .photos.hope{grid-template-columns:1.82fr 1.45fr 1.78fr}
@@ -78,7 +80,7 @@
     body{font-size:17px} .wrap{padding:0 22px}
     nav ul{display:none}
     .hero{padding:48px 0} .hero .wrap{grid-template-columns:1fr;gap:32px} .hero img{max-width:420px}
-    .grid2,.split,.photos.stf,.photos.sport,.photos.hope,.photos.pair{grid-template-columns:1fr}
+    .grid2,.split,.photos.stf,.photos.sport,.photos.hope,.photos.pair,.photos.trio{grid-template-columns:1fr}
     .stats{grid-template-columns:1fr} .bar{grid-template-columns:120px 1fr 40px}
     .photos.stf figure:not(:last-child),.photos.sport figure:first-child,.photos.sport figure:nth-child(3){max-width:420px} section{padding:52px 0} .card{padding:24px}
   }
@@ -262,7 +264,7 @@
 
 <section id="projects"><div class="wrap">
   <h2>Projects</h2>
-  <p class="lead">Two live tools I built to teach and measure reasoning. Both are open to try.</p>
+  <p class="lead">Two live tools I built to teach and measure reasoning, both open to try, and a study of fake news detection.</p>
   <div class="projects">
     <article class="project">
       <a class="shot" href="https://huggingface.co/spaces/Devang1211/Science-Bridge-AI" target="_blank" rel="noopener" aria-label="Open the Reasoning Evaluator">
@@ -296,6 +298,17 @@
       </div>
     </article>
   </div>
+  <article class="card casestudy">
+    <span class="tag">NLP &middot; GradCircle</span>
+    <h3>Fake News Detection</h3>
+    <p>A machine learning project that classifies news articles as fake or real from their text, using TF-IDF features and a linear support vector classifier.</p>
+    <p><b>Result:</b> about 99.4% accuracy (8,927 of 8,980 test articles). <b>Limitation:</b> the strongest signals include source cues such as the word &ldquo;Reuters&rdquo;, so this score does not show the model can judge whether a new article is true.</p>
+    <div class="photos trio">
+      <figure><a href="images/fakenews-problem.jpg" target="_blank"><img src="images/fakenews-problem.jpg" alt="Slide with the problem statement for fake news detection" loading="lazy"></a><figcaption>The problem.</figcaption></figure>
+      <figure><a href="images/fakenews-objectives.jpg" target="_blank"><img src="images/fakenews-objectives.jpg" alt="Slide listing the project objectives" loading="lazy"></a><figcaption>Objectives.</figcaption></figure>
+      <figure><a href="images/fakenews-results.jpg" target="_blank"><img src="images/fakenews-results.jpg" alt="Notebook outputs: code, top features, charts, ROC curve and confusion matrix" loading="lazy"></a><figcaption>Code and results. Click to enlarge.</figcaption></figure>
+    </div>
+  </article>
 </div></section>
 
 <section id="writing"><div class="wrap">
